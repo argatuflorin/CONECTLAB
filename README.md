@@ -1,4 +1,4 @@
-# ConectLab EB104 – module comune pe familii (HA, CE, …) și proiecte (CL-P)
+# ConectLab EB104 – module comune pe familii (HA, CE, PX, …) și proiecte (CL-P)
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24411945.svg)](https://doi.org/10.5281/zenodo.24411945)
 
@@ -21,6 +21,12 @@ Portal: https://argatuflorin.github.io/CONECTLAB/
 |---|---|---|
 | CE01 | Protecție diferențială, măsură și IoT local (Sinotimer SVP-688W) – din proiectul CL-P01 | [CONECTLAB_CE01_Protectie_Diferentiala_Masura_IoT_v1.0.html](https://argatuflorin.github.io/CONECTLAB/CE01/CONECTLAB_CE01_Protectie_Diferentiala_Masura_IoT_v1.0.html) |
 
+## PX · Proxmox și virtualizare
+
+| Cod | Modul | Aplicație |
+|---|---|---|
+| PX01 | Instalarea Proxmox VE pe un mini-PC (Dell OptiPlex 3060 Micro): stick, BIOS, IP fix, surse de actualizare, upgrade în fundal – instalare reală, cu probleme rezolvate | [CONECTLAB_PX01_Instalare_Proxmox_VE_v1.0.html](https://argatuflorin.github.io/CONECTLAB/PX01/CONECTLAB_PX01_Instalare_Proxmox_VE_v1.0.html) |
+
 ## Proiecte ConectLab (CL-P)
 
 | Cod | Proiect | Aplicație |
@@ -30,7 +36,7 @@ Portal: https://argatuflorin.github.io/CONECTLAB/
 
 Aplicațiile rulează local în browser; nu transmit date și nu trimit note.
 
-Codurile vechi M01–M03 (folderele M0x/) redirecționează automat către HA01–HA03; modulele noi primesc direct coduri pe teme (HA04, CE01…).
+Codurile vechi M01–M03 (folderele M0x/) redirecționează automat către HA01–HA03; modulele noi primesc direct coduri pe teme (HA04, CE01, PX01…).
 
 <!-- licenta-citare -->
 ## Licență și citare
