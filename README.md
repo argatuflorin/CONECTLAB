@@ -26,6 +26,7 @@ Portal: https://argatuflorin.github.io/CONECTLAB/
 | Cod | Modul | Aplicație |
 |---|---|---|
 | PX01 | Instalarea Proxmox VE pe un mini-PC (Dell OptiPlex 3060 Micro): stick, BIOS, IP fix, surse de actualizare, upgrade în fundal – instalare reală, cu probleme rezolvate | [CONECTLAB_PX01_Instalare_Proxmox_VE_v1.0.html](https://argatuflorin.github.io/CONECTLAB/PX01/CONECTLAB_PX01_Instalare_Proxmox_VE_v1.0.html) |
+| PX02 | Acces la distanță redundant cu Tailscale: al doilea subnet router într-un container Proxmox, cu test de failover real | [CONECTLAB_PX02_Tailscale_Router_Redundant_v1.0.html](https://argatuflorin.github.io/CONECTLAB/PX02/CONECTLAB_PX02_Tailscale_Router_Redundant_v1.0.html) |
 
 ## Proiecte ConectLab (CL-P)
 
@@ -36,7 +37,7 @@ Portal: https://argatuflorin.github.io/CONECTLAB/
 
 Aplicațiile rulează local în browser; nu transmit date și nu trimit note.
 
-Codurile vechi M01–M03 (folderele M0x/) redirecționează automat către HA01–HA03; modulele noi primesc direct coduri pe teme (HA04, CE01, PX01…).
+Codurile vechi M01–M03 (folderele M0x/) redirecționează automat către HA01–HA03; modulele noi primesc direct coduri pe teme (HA04, CE01, PX01, PX02…).
 
 <!-- licenta-citare -->
 ## Licență și citare
